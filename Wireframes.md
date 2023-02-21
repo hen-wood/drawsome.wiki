@@ -46,3 +46,7 @@
 ## Round End Screen
 
 <img width="955" alt="round-end-screen" src="https://user-images.githubusercontent.com/104668677/220264637-b138b96b-6d63-423c-8fdf-6d2d5b418324.png">
+
+## Game Over Screen
+
+<img width="958" alt="game-over" src="https://user-images.githubusercontent.com/104668677/220268303-db4729a9-84c2-4a83-b062-138d2c36a3b3.png">
