@@ -37,5 +37,4 @@
 
 ## Drawing interface
 
-<img width="953" alt="drawing-interface" src="https://user-images.githubusercontent.com/104668677/220249703-51e14d1b-b35d-45d3-bf65-a9839010ba54.png">
-
+<img width="953" alt="drawing-interface" src="https://user-images.githubusercontent.com/104668677/220251993-1d689356-a8ec-4188-9100-1280ab92aadc.png">
