@@ -38,3 +38,11 @@
 ## Drawing interface
 
 <img width="953" alt="drawing-interface" src="https://user-images.githubusercontent.com/104668677/220251993-1d689356-a8ec-4188-9100-1280ab92aadc.png">
+
+## Voting screen
+
+<img width="956" alt="vote-screen" src="https://user-images.githubusercontent.com/104668677/220264541-81beca75-c262-46c3-ac68-fab8c73de9ed.png">
+
+## Round End Screen
+
+<img width="955" alt="round-end-screen" src="https://user-images.githubusercontent.com/104668677/220264637-b138b96b-6d63-423c-8fdf-6d2d5b418324.png">
