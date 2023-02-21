@@ -31,6 +31,10 @@
 
 <img width="957" alt="create-prompts" src="https://user-images.githubusercontent.com/104668677/220238858-e06cbc11-f1f2-4445-bc17-9c2bff3e2711.png">
 
+## Game lobby
+
+<img width="947" alt="game-lobby" src="https://user-images.githubusercontent.com/104668677/220249778-746687e3-378f-4ebe-b1ae-642b8d7c3e8a.png">
+
 ## Drawing interface
 
 <img width="953" alt="drawing-interface" src="https://user-images.githubusercontent.com/104668677/220249703-51e14d1b-b35d-45d3-bf65-a9839010ba54.png">
