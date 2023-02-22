@@ -38,9 +38,29 @@
     * I can log out of my account and be redirected to a page displaying recent FauxTweets.
       * So that I can easily log out to keep my information secure.
 
+## Drawsome Drawings
+
+### Create a drawing
+
+* During a game round, I want to be able to use a simple drawing interface.
+  * So that I can create a drawing based on a prompt
+  * The drawing should be uploaded to AWS S3 after it is submitted
+
+### Viewing Drawings
+
+* As a logged in user, I should be able to see all of my past drawings.
+
+### Deleting Drawings
+
+* As a logged in user, I should be able to delete any of my past drawings
+
+### Updating Drawing title
+
+* As a logged in user, I should be able to update the title of any of my past drawings
+
 ## Drawsome Games
 
-### Create a Drawsome game
+### Create a Drawsome game state
 
 * As a logged in user, I want to be able to create a new Drawsome game.
   * When I'm on the `/new-game` page:
@@ -60,18 +80,3 @@
   * The winner
   * The drawings and results for each round
 
-## Drawsome drawings
-
-### Create a drawing during a game
-
-* During a game round, I want to be able to use a simple drawing interface.
-  * So that I can create a drawing based on a prompt
-  * The drawing should be uploaded to AWS S3 after it is submitted
-
-### Viewing Drawings
-
-* As a logged in user, I should be able to see all of my past drawings.
-
-### Deleting Drawings
-
-* As a logged in user, I should be able to delete any of my past drawings
